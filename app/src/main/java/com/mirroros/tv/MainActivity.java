@@ -53,7 +53,7 @@ public class MainActivity extends AppCompatActivity {
                             + "font-family:sans-serif;text-align:center;'>"
                             + "<h2 style='font-weight:500;letter-spacing:0.15em;'>MIRROR OS</h2>"
                             + "<p style='color:#6A655E;font-size:15px;'>网络连接中，请确认小米电视已连接 Wi-Fi</p>"
-                            + "<button onclick='location.href="" + TARGET_URL + ""' "
+                            + "<button onclick='location.reload()' "
                             + "style='margin-top:16px;padding:12px 28px;border:none;border-radius:999px;"
                             + "background:#22201D;color:#fff;font-size:15px;'>重新加载</button>"
                             + "</body></html>";
